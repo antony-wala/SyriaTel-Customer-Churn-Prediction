@@ -1,5 +1,7 @@
 # SyriaTel Customer Churn Prediction
 
+<img src="images/call_pic.png" alt="csr" width="950" height = "300">
+
 ## Overview
 This project builds a machine learning model to predict which customers are likely to **churn** — that is, stop using SyriaTel's services in the near future.  
 The goal is to give the retention and marketing teams an early warning system so they can reach out with targeted offers, better support, or plan adjustments before customers leave.
